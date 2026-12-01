@@ -1,0 +1,139 @@
+
+@use "../../styles/variables" as *;
+
+.driversPage {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  color: $text-primary;
+}
+
+.driverRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid $border;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background: $surface-blue;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary-blue;
+    outline-offset: -2px;
+  }
+}
+
+.driverInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.driverIcon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #e5f0ff;
+  color: $primary-blue;
+}
+.selectedDriver {
+  background: $surface-blue;
+  box-shadow: inset 3px 0 0 $primary-blue;
+
+  &:hover {
+    background: $surface-blue;
+  }
+}
+
+.driverName {
+  font-weight: 600 !important;
+  color: $text-primary;
+}
+
+.driverSubtitle {
+  font-size: 13px !important;
+  color: $text-secondary;
+}
+
+.arrowIcon {
+  color: $text-secondary;
+  flex-shrink: 0;
+}
+
+.expandedContent {
+  padding: 16px 24px 20px 84px;
+  background: #f8fbff;
+  border-bottom: 1px solid $border;
+}
+
+.monthRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 8px;
+  border: 1px solid $border;
+  border-radius: 10px;
+  background: #ffffff;
+  color: $text-primary;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  &:hover {
+    background: $surface-blue;
+    border-color: $primary-blue;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary-blue;
+    outline-offset: 2px;
+  }
+
+  svg:last-child {
+    margin-left: auto;
+    color: $text-secondary;
+  }
+}
+
+@media (max-width: 600px) {
+  .driverRow {
+    padding: 14px 12px;
+  }
+
+  .driverIcon {
+    width: 40px;
+    height: 40px;
+  }
+  .expandedContent {
+    padding: 12px;
+  }
+
+  .monthRow {
+    padding: 12px;
+    gap: 12px;
+  }
+}
+
