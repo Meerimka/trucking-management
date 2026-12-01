@@ -19,6 +19,7 @@ import CalendarMonthOutlinedIcon from "@mui/icons-material/CalendarMonthOutlined
 import InputAdornment from "@mui/material/InputAdornment";
 import IconButton from "@mui/material/IconButton";
 import CloseIcon from "@mui/icons-material/Close";
+import DriverPerformance from "../../components/drivers/DriverPerformance";
 
 export default function DriversPage() {
     const [driverName, setDriverName] = useState("");
@@ -136,6 +137,7 @@ export default function DriversPage() {
             <Paper
                 elevation={0}
                 sx={{
+                    mb:3,
                     p: 3,
                     borderRadius: 2,
                     border: "1px solid #e0e0e0",
@@ -292,6 +294,9 @@ export default function DriversPage() {
                     </Box>
                 ))}
             </Paper>
+
+            <DriverPerformance />
+
         </Box>
     );
 }
